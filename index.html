@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="de-DE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Daniela Furcas-Lindner — Stadtführerin Regensburg</title>
+  <meta name="description" content="Zertifizierte Stadtführerin in Regensburg. Entdecken Sie das UNESCO-Welterbe mit persönlichem Erzählstil. Touren auf Deutsch, Englisch und Italienisch. BVGD-zertifiziert.">
+  <meta name="keywords" content="Stadtführung Regensburg, Stadtführerin Regensburg, Regensburg Tour Guide, Walhalla Tour, BVGD, Steinerne Brücke">
+  <meta name="author" content="Daniela Furcas-Lindner">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Daniela Furcas-Lindner — Stadtführerin Regensburg">
+  <meta property="og:description" content="Zertifizierte Stadtführerin in Regensburg. Geschichte, die lebt. Geschichten, die bleiben.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1666293340193-25c1a3753a24?w=1200&auto=format&fit=crop&q=80">
+
+  <!-- SVG favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='47' fill='%231C1C2E' stroke='%23C9A84C' stroke-width='5'/><text x='50' y='65' text-anchor='middle' font-family='Georgia,serif' font-size='36' fill='%23C9A84C' font-weight='bold'>D</text></svg>">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav id="site-nav" class="nav" role="navigation" aria-label="Hauptnavigation">
+  <div class="container nav__inner">
+
+    <a href="#" class="nav__logo" aria-label="Daniela Furcas-Lindner — Zur Startseite">
+      <div class="monogram" aria-hidden="true">DFL</div>
+      <span class="nav__name">Daniela Furcas-Lindner</span>
+    </a>
+
+    <ul class="nav__links" role="list">
+      <li><a href="#ueber-mich" data-i18n="nav.about">Über mich</a></li>
+      <li><a href="#touren" data-i18n="nav.tours">Touren</a></li>
+      <li><a href="#highlights" data-i18n="nav.highlights">Highlights</a></li>
+      <li><a href="#warum-daniela" data-i18n="nav.why">Warum ich</a></li>
+      <li><a href="#kontakt" data-i18n="nav.contact">Kontakt</a></li>
+    </ul>
+
+    <div class="nav__actions">
+      <button class="lang-toggle js-lang-toggle" aria-label="Switch to English">EN</button>
+      <a href="#kontakt" class="btn btn--primary btn--sm" data-i18n="nav.cta">Jetzt buchen</a>
+      <button id="menu-toggle" class="menu-toggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+      </button>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Mobile Overlay Menu -->
+<div id="mobile-menu" class="mobile-menu" role="dialog" aria-label="Mobilnavigation">
+  <ul class="mobile-menu__links">
+    <li><a href="#ueber-mich" data-i18n="nav.about">Über mich</a></li>
+    <li><a href="#touren" data-i18n="nav.tours">Touren</a></li>
+    <li><a href="#highlights" data-i18n="nav.highlights">Highlights</a></li>
+    <li><a href="#warum-daniela" data-i18n="nav.why">Warum ich</a></li>
+    <li><a href="#kontakt" data-i18n="nav.contact">Kontakt</a></li>
+  </ul>
+  <div class="mobile-menu__footer">
+    <button class="lang-toggle js-lang-toggle" aria-label="Switch to English">EN</button>
+    <a href="#kontakt" class="btn btn--primary" data-i18n="nav.cta">Jetzt buchen</a>
+  </div>
+</div>
+
+<main>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="hero" aria-label="Hero — Willkommen">
+  <div class="hero__bg" aria-hidden="true"></div>
+  <div class="hero__overlay" aria-hidden="true"></div>
+
+  <div class="container hero__content">
+    <div class="hero__eyebrow-tag reveal" data-i18n="hero.eyebrow">
+      Zertifizierte Stadtführerin · Regensburg
+    </div>
+    <h1 class="hero__headline reveal">
+      <span data-i18n="hero.headline.line1">Entdecken Sie</span><br>
+      <em data-i18n="hero.headline.line2">Regensburg</em>
+    </h1>
+    <p class="hero__subline reveal" data-i18n="hero.subline">
+      Geschichte, die lebt. Geschichten, die bleiben.
+    </p>
+    <div class="hero__ctas reveal">
+      <a href="#touren" class="btn btn--primary" data-i18n="hero.cta.primary">Touren entdecken</a>
+      <a href="#kontakt" class="btn btn--ghost" data-i18n="hero.cta.secondary">Kontakt aufnehmen</a>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true">
+    <span class="scroll-line"></span>
+    <span data-i18n="hero.scroll">Scrollen</span>
+  </div>
+</section>
+
+<!-- ============================================================
+     STATS STRIP
+     ============================================================ -->
+<div class="stats-strip" aria-label="Auf einen Blick">
+  <div class="container stats-strip__inner">
+    <div class="stat reveal">
+      <span class="stat__number" data-target="500" data-suffix="+">500+</span>
+      <span class="stat__label" data-i18n="stats.tours.label">geführte Touren</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat__number" data-target="3" data-suffix="">3</span>
+      <span class="stat__label" data-i18n="stats.langs.label">Sprachen</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat__number" data-target="15" data-suffix="+">15+</span>
+      <span class="stat__label" data-i18n="stats.years.label">Jahre Erfahrung</span>
+    </div>
+    <div class="stat reveal">
+      <span class="stat__number" aria-hidden="true">✓</span>
+      <span class="stat__label" data-i18n="stats.cert.label">BVGD-zertifiziert</span>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     ABOUT / ÜBER MICH
+     ============================================================ -->
+<section class="about section" id="ueber-mich" aria-labelledby="about-heading">
+  <div class="container about__grid">
+
+    <!-- Image column -->
+    <div class="about__image-wrap reveal">
+      <div class="about__image-frame">
+        <img
+          src="https://die-gaestefuehrer.de/images/supplier/member/member_1011.jpg"
+          alt="Daniela Furcas-Lindner, Stadtführerin in Regensburg"
+          width="800"
+          height="1000"
+          loading="eager"
+          onerror="this.src='https://images.unsplash.com/photo-1552484384-431becddccce?w=800&auto=format&fit=crop&q=80'"
+        >
+      </div>
+      <div class="about__img-badge">
+        <span class="about__img-badge-icon" aria-hidden="true">🏅</span>
+        <div class="about__img-badge-text">
+          <strong>BVGD</strong>
+          <span>DIN EN 15565</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Content column -->
+    <div class="about__content">
+      <div>
+        <p class="eyebrow reveal" data-i18n="about.eyebrow">01 · Über mich</p>
+        <h2 id="about-heading" class="reveal" data-i18n="about.headline">
+          Ihre persönliche Stadtführerin in Regensburg
+        </h2>
+      </div>
+
+      <div class="about__bio reveal">
+        <p data-i18n="about.bio1">
+          Mit Leidenschaft für Geschichte und einem Gespür für fesselnde Geschichten nehme ich Sie mit auf eine Reise durch mehr als 2.000 Jahre Stadtgeschichte. Als BVGD-zertifizierte Führerin und Mitglied der Gästeführer Region Regensburg e.V. verbinde ich fundiertes Fachwissen mit einem einzigartigen Erzählstil.
+        </p>
+        <p data-i18n="about.bio2">
+          Ob Altstadtführung, Ausflug zur Walhalla oder eine private Entdeckungstour — ich öffne Ihnen die Tür zu den Geschichten, die hinter jedem Stein dieses UNESCO-Welterbes verborgen liegen.
+        </p>
+      </div>
+
+      <blockquote class="about__blockquote reveal" cite="Daniela Furcas-Lindner">
+        <p data-i18n="about.quote">
+          „Ich erkläre Ihnen nicht nur Daten und Fakten — ich erzähle Ihnen die Geschichten dahinter."
+        </p>
+      </blockquote>
+
+      <p class="about__languages reveal" data-i18n="about.languages">
+        Sprachen: Deutsch · English · Italiano
+      </p>
+
+      <div class="about__badges reveal">
+        <span class="badge" data-i18n="about.badge1">BVGD-zertifiziert</span>
+        <span class="badge" data-i18n="about.badge2">Gästeführer Region Regensburg e.V.</span>
+      </div>
+
+      <div class="reveal">
+        <a href="#kontakt" class="btn btn--outline" data-i18n="nav.cta">Jetzt buchen</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     TOURS / MEINE TOUREN
+     ============================================================ -->
+<section class="tours section section--offwhite" id="touren" aria-labelledby="tours-heading">
+  <div class="container">
+
+    <div class="section-header section-header--center">
+      <p class="eyebrow reveal" data-i18n="tours.eyebrow">02 · Meine Touren</p>
+      <h2 id="tours-heading" class="reveal" data-i18n="tours.headline">Unvergessliche Erlebnisse</h2>
+      <p class="section-header__sub reveal" data-i18n="tours.subline">
+        Für Gruppen und Einzelreisende — maßgeschneidert auf Ihre Wünsche.
+      </p>
+    </div>
+
+    <div class="tours__grid reveal-group">
+
+      <!-- Tour 1: Altstadt -->
+      <article class="tour-card reveal">
+        <div class="tour-card__img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1665658450079-c1eeb915d0c9?w=900&auto=format&fit=crop&q=80"
+            alt="Regensburg Altstadt mit Blick auf den Dom"
+            width="900"
+            height="563"
+            loading="lazy"
+          >
+        </div>
+        <div class="tour-card__body">
+          <span class="tour-tag" data-i18n="tour1.tag">Klassiker</span>
+          <h3 class="tour-card__title" data-i18n="tour1.title">Altstadtführung Regensburg</h3>
+          <p class="tour-card__desc" data-i18n="tour1.desc">
+            Das UNESCO-Welterbe hautnah: Steinerne Brücke, Dom St. Peter und geheimnisvolle Gassen — 2.000 Jahre Geschichte erwachen zum Leben.
+          </p>
+          <p class="tour-card__detail" data-i18n="tour1.detail">2–3 Std. · Gruppe & Privat · DE / EN / IT</p>
+          <a href="#kontakt" class="btn btn--outline" data-i18n="tour1.cta">Anfragen</a>
+        </div>
+      </article>
+
+      <!-- Tour 2: Walhalla -->
+      <article class="tour-card reveal">
+        <div class="tour-card__img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1539190346343-2063b7a88208?w=900&auto=format&fit=crop&q=80"
+            alt="Walhalla Denkmal an der Donau bei Regensburg"
+            width="900"
+            height="563"
+            loading="lazy"
+          >
+        </div>
+        <div class="tour-card__body">
+          <span class="tour-tag" data-i18n="tour2.tag">Tagesausflug</span>
+          <h3 class="tour-card__title" data-i18n="tour2.title">Walhalla & Kloster Weltenburg</h3>
+          <p class="tour-card__desc" data-i18n="tour2.desc">
+            Bayerns Ruhmeshalle thront über der Donau. Dazu: das Kloster Weltenburg im Donaudurchbruch — Heimat der ältesten Klosterbrauerei der Welt.
+          </p>
+          <p class="tour-card__detail" data-i18n="tour2.detail">Ganztags · Gruppe & Privat · DE / EN / IT</p>
+          <a href="#kontakt" class="btn btn--outline" data-i18n="tour2.cta">Anfragen</a>
+        </div>
+      </article>
+
+      <!-- Tour 3: München/Nürnberg -->
+      <article class="tour-card reveal">
+        <div class="tour-card__img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1573469616737-1f415df22f4c?w=900&auto=format&fit=crop&q=80"
+            alt="Bayern Tagesausflug Landschaft"
+            width="900"
+            height="563"
+            loading="lazy"
+          >
+        </div>
+        <div class="tour-card__body">
+          <span class="tour-tag" data-i18n="tour3.tag">Tagesausflug</span>
+          <h3 class="tour-card__title" data-i18n="tour3.title">München & Nürnberg</h3>
+          <p class="tour-card__desc" data-i18n="tour3.desc">
+            Bayerns Metropolen neu erleben: Tagesausflüge nach München oder Nürnberg — professionell geführt, entspannt und unvergesslich.
+          </p>
+          <p class="tour-card__detail" data-i18n="tour3.detail">Ganztags · Gruppe & Privat · DE / EN / IT</p>
+          <a href="#kontakt" class="btn btn--outline" data-i18n="tour3.cta">Anfragen</a>
+        </div>
+      </article>
+
+      <!-- Tour 4: Privat -->
+      <article class="tour-card reveal">
+        <div class="tour-card__img-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1567064208381-83e94020aee8?w=900&auto=format&fit=crop&q=80"
+            alt="Private Stadtführung durch historische Gassen"
+            width="900"
+            height="563"
+            loading="lazy"
+          >
+        </div>
+        <div class="tour-card__body">
+          <span class="tour-tag" data-i18n="tour4.tag">Exklusiv</span>
+          <h3 class="tour-card__title" data-i18n="tour4.title">Individuelle Privatführung</h3>
+          <p class="tour-card__desc" data-i18n="tour4.desc">
+            Ihre Tour, Ihre Themen, Ihr Tempo. Ein exklusives Erlebnis ganz nach Ihren Wünschen — für Paare, Familien oder kleine Gruppen.
+          </p>
+          <p class="tour-card__detail" data-i18n="tour4.detail">Flexibel · Nur für Sie · DE / EN / IT</p>
+          <a href="#kontakt" class="btn btn--outline" data-i18n="tour4.cta">Anfragen</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="tours__footer reveal">
+      <a href="#kontakt" class="btn btn--primary" data-i18n="tours.cta">Tour anfragen</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     HIGHLIGHTS / SEHENSWÜRDIGKEITEN
+     ============================================================ -->
+<section class="highlights section section--dark" id="highlights" aria-labelledby="highlights-heading">
+  <div class="container">
+
+    <div class="section-header section-header--center">
+      <p class="eyebrow reveal" data-i18n="highlights.eyebrow">03 · Highlights</p>
+      <h2 id="highlights-heading" class="reveal" data-i18n="highlights.headline">Die Schätze Regensburgs</h2>
+      <p class="section-header__sub reveal" data-i18n="highlights.subline">
+        Von der Steinernen Brücke bis zur Walhalla — entdecken Sie die schönsten Orte.
+      </p>
+    </div>
+
+    <div class="highlights__grid reveal-group">
+
+      <div class="attr-card reveal">
+        <img class="attr-card__img"
+          src="https://images.unsplash.com/photo-1712743416051-76f664a6de19?w=800&auto=format&fit=crop&q=80"
+          alt="Steinerne Brücke über die Donau in Regensburg"
+          loading="lazy">
+        <div class="attr-card__overlay" aria-hidden="true"></div>
+        <div class="attr-card__text">
+          <p class="attr-card__title" data-i18n="attr1.title">Steinerne Brücke</p>
+          <p class="attr-card__sub" data-i18n="attr1.sub">Älteste Brücke Deutschlands · 12. Jh.</p>
+        </div>
+      </div>
+
+      <div class="attr-card reveal">
+        <img class="attr-card__img"
+          src="https://images.unsplash.com/photo-1548625149-720754963064?w=800&auto=format&fit=crop&q=80"
+          alt="Dom St. Peter in Regensburg"
+          loading="lazy">
+        <div class="attr-card__overlay" aria-hidden="true"></div>
+        <div class="attr-card__text">
+          <p class="attr-card__title" data-i18n="attr2.title">Dom St. Peter</p>
+          <p class="attr-card__sub" data-i18n="attr2.sub">Gotisches Meisterwerk · UNESCO Welterbe</p>
+        </div>
+      </div>
+
+      <div class="attr-card reveal">
+        <img class="attr-card__img"
+          src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&auto=format&fit=crop&q=80"
+          alt="Historische Wurstküche Regensburg"
+          loading="lazy">
+        <div class="attr-card__overlay" aria-hidden="true"></div>
+        <div class="attr-card__text">
+          <p class="attr-card__title" data-i18n="attr3.title">Historische Wurstküche</p>
+          <p class="attr-card__sub" data-i18n="attr3.sub">Ältestes Restaurant Deutschlands · seit 1135</p>
+        </div>
+      </div>
+
+      <div class="attr-card reveal">
+        <img class="attr-card__img"
+          src="https://images.unsplash.com/photo-1705511290996-13083a3924ca?w=800&auto=format&fit=crop&q=80"
+          alt="Walhalla Denkmal in Donaustauf"
+          loading="lazy">
+        <div class="attr-card__overlay" aria-hidden="true"></div>
+        <div class="attr-card__text">
+          <p class="attr-card__title" data-i18n="attr4.title">Walhalla</p>
+          <p class="attr-card__sub" data-i18n="attr4.sub">Bayerns Ruhmeshalle · Donaustauf</p>
+        </div>
+      </div>
+
+      <div class="attr-card reveal">
+        <img class="attr-card__img"
+          src="https://images.unsplash.com/photo-1585841169776-a29ee1eedd23?w=800&auto=format&fit=crop&q=80"
+          alt="Kloster Weltenburg am Donaudurchbruch"
+          loading="lazy">
+        <div class="attr-card__overlay" aria-hidden="true"></div>
+        <div class="attr-card__text">
+          <p class="attr-card__title" data-i18n="attr5.title">Kloster Weltenburg</p>
+          <p class="attr-card__sub" data-i18n="attr5.sub">Älteste Klosterbrauerei der Welt</p>
+        </div>
+      </div>
+
+      <div class="attr-card reveal">
+        <img class="attr-card__img"
+          src="https://images.unsplash.com/photo-1596394516093-501ba68a0ba6?w=800&auto=format&fit=crop&q=80"
+          alt="Befreiungshalle in Kelheim"
+          loading="lazy">
+        <div class="attr-card__overlay" aria-hidden="true"></div>
+        <div class="attr-card__text">
+          <p class="attr-card__title" data-i18n="attr6.title">Befreiungshalle</p>
+          <p class="attr-card__sub" data-i18n="attr6.sub">Denkmal König Ludwigs I. · Kelheim</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY DANIELA / WARUM ICH?
+     ============================================================ -->
+<section class="why section" id="warum-daniela" aria-labelledby="why-heading">
+  <div class="container">
+
+    <div class="section-header section-header--center">
+      <p class="eyebrow reveal" data-i18n="why.eyebrow">04 · Warum Daniela?</p>
+      <h2 id="why-heading" class="reveal" data-i18n="why.headline">Mehr als eine Führung</h2>
+      <p class="section-header__sub reveal" data-i18n="why.subline">
+        Was mich von anderen Stadtführern unterscheidet.
+      </p>
+    </div>
+
+    <div class="why__grid reveal-group">
+
+      <div class="feature-card reveal">
+        <div class="feature-card__icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.4h7.6L12 2z"/>
+          </svg>
+        </div>
+        <h3 class="feature-card__title" data-i18n="why1.title">BVGD-zertifiziert</h3>
+        <p class="feature-card__desc" data-i18n="why1.desc">
+          Geprüfte Qualität nach europäischem Standard DIN EN 15565 — Ihre Garantie für professionelle, zuverlässige Stadtführungen.
+        </p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-card__icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <h3 class="feature-card__title" data-i18n="why2.title">Drei Sprachen</h3>
+        <p class="feature-card__desc" data-i18n="why2.desc">
+          Deutsch, Englisch und Italienisch — damit sich jeder Gast in seiner Muttersprache willkommen und verstanden fühlt.
+        </p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-card__icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+        </div>
+        <h3 class="feature-card__title" data-i18n="why3.title">Lebendiges Storytelling</h3>
+        <p class="feature-card__desc" data-i18n="why3.desc">
+          Keine trockene Faktensammlung, sondern lebendige Geschichten. Geschichte, die berührt, überrascht und begeistert.
+        </p>
+      </div>
+
+      <div class="feature-card reveal">
+        <div class="feature-card__icon" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <h3 class="feature-card__title" data-i18n="why4.title">Lokale Expertise</h3>
+        <p class="feature-card__desc" data-i18n="why4.desc">
+          Als echte Kennerin der Stadt zeige ich Ihnen nicht nur bekannte Highlights, sondern auch verborgene Schätze.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     TESTIMONIALS / STIMMEN
+     ============================================================ -->
+<section class="testimonials section section--dark" id="stimmen" aria-labelledby="testi-heading">
+  <div class="container">
+
+    <div class="section-header section-header--center">
+      <p class="eyebrow reveal" data-i18n="testi.eyebrow">05 · Stimmen</p>
+      <h2 id="testi-heading" class="reveal" data-i18n="testi.headline">Was meine Gäste sagen</h2>
+    </div>
+
+    <div class="testimonials__grid reveal-group">
+
+      <article class="testi-card reveal">
+        <div class="testi-card__stars" aria-label="5 von 5 Sternen">
+          <span aria-hidden="true">★★★★★</span>
+        </div>
+        <p class="testi-card__text" data-i18n="testi1.text">
+          „Daniela hat unseren Aufenthalt in Regensburg unvergesslich gemacht. Ihre Leidenschaft für die Geschichte der Stadt ist ansteckend — wir haben so viel gelernt und dabei herzlich gelacht."
+        </p>
+        <div class="testi-card__author">
+          <p class="testi-card__name" data-i18n="testi1.author">Maria & Thomas K.</p>
+          <p class="testi-card__origin" data-i18n="testi1.origin">München, Deutschland</p>
+        </div>
+      </article>
+
+      <article class="testi-card reveal">
+        <div class="testi-card__stars" aria-label="5 out of 5 stars">
+          <span aria-hidden="true">★★★★★</span>
+        </div>
+        <p class="testi-card__text" data-i18n="testi2.text">
+          "An incredible experience! Daniela's English is flawless and her knowledge encyclopedic. She made 2,000 years of history feel alive and personal. Absolutely unreservedly recommended!"
+        </p>
+        <div class="testi-card__author">
+          <p class="testi-card__name" data-i18n="testi2.author">Sarah L.</p>
+          <p class="testi-card__origin" data-i18n="testi2.origin">London, United Kingdom</p>
+        </div>
+      </article>
+
+      <article class="testi-card reveal">
+        <div class="testi-card__stars" aria-label="5 su 5 stelle">
+          <span aria-hidden="true">★★★★★</span>
+        </div>
+        <p class="testi-card__text" data-i18n="testi3.text">
+          "La guida più bella che abbia mai avuto. Daniela ci ha raccontato storie che non avremmo mai trovato su nessuna guida turistica. Grazie di cuore!"
+        </p>
+        <div class="testi-card__author">
+          <p class="testi-card__name" data-i18n="testi3.author">Marco F.</p>
+          <p class="testi-card__origin" data-i18n="testi3.origin">Milano, Italia</p>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     GALLERY / EINDRÜCKE
+     ============================================================ -->
+<section class="gallery section section--offwhite" id="galerie" aria-labelledby="gallery-heading">
+  <div class="container">
+
+    <div class="section-header section-header--center">
+      <p class="eyebrow reveal" data-i18n="gallery.eyebrow">06 · Eindrücke</p>
+      <h2 id="gallery-heading" class="reveal" data-i18n="gallery.headline">Regensburg in Bildern</h2>
+    </div>
+
+    <div class="gallery__grid reveal-group">
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1666293340193-25c1a3753a24?w=1200&auto=format&fit=crop&q=80"
+          alt="Regensburg Panoramablick" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1712743416051-76f664a6de19?w=800&auto=format&fit=crop&q=80"
+          alt="Steinerne Brücke Regensburg" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1666293652286-9d37ff3aca5d?w=800&auto=format&fit=crop&q=80"
+          alt="Regensburg Altstadt Dächer" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1665658450079-c1eeb915d0c9?w=800&auto=format&fit=crop&q=80"
+          alt="Regensburg an der Donau" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1573469616737-1f415df22f4c?w=800&auto=format&fit=crop&q=80"
+          alt="Bayern Landschaft" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1539190346343-2063b7a88208?w=800&auto=format&fit=crop&q=80"
+          alt="Walhalla Säulen" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1567064208381-83e94020aee8?w=800&auto=format&fit=crop&q=80"
+          alt="Historische Gassen Regensburg" loading="lazy">
+      </div>
+      <div class="gallery__item reveal">
+        <img src="https://images.unsplash.com/photo-1705511290996-13083a3924ca?w=800&auto=format&fit=crop&q=80"
+          alt="Walhalla Außenansicht" loading="lazy">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT / KONTAKT
+     ============================================================ -->
+<section class="contact section" id="kontakt" aria-labelledby="contact-heading">
+  <div class="container contact__inner">
+
+    <div class="section-header">
+      <p class="eyebrow reveal" data-i18n="contact.eyebrow">07 · Kontakt</p>
+      <h2 id="contact-heading" class="reveal" data-i18n="contact.headline">Ihre Führung beginnt hier</h2>
+      <p class="contact__subline reveal" data-i18n="contact.subline">
+        Schreiben Sie mir — ich beantworte jede Anfrage persönlich innerhalb von 24 Stunden.
+      </p>
+    </div>
+
+    <div class="contact__grid">
+
+      <!-- Form side -->
+      <div class="reveal">
+        <form id="contact-form" class="contact-form" novalidate>
+
+          <div class="form-group">
+            <label class="form-label" for="field-name" data-i18n="form.name.label">Ihr Name</label>
+            <input
+              id="field-name"
+              class="form-input"
+              type="text"
+              name="name"
+              autocomplete="name"
+              data-i18n-placeholder="form.name.placeholder"
+              placeholder="Max Mustermann"
+              required
+            >
+            <span class="form-error" id="error-name" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="field-email" data-i18n="form.email.label">Ihre E-Mail</label>
+            <input
+              id="field-email"
+              class="form-input"
+              type="email"
+              name="email"
+              autocomplete="email"
+              data-i18n-placeholder="form.email.placeholder"
+              placeholder="max@beispiel.de"
+              required
+            >
+            <span class="form-error" id="error-email" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="field-tour" data-i18n="form.tour.label">Gewünschte Tour (optional)</label>
+            <select id="field-tour" class="form-input" name="tour">
+              <option value="" data-i18n-option="form.tour.default">Bitte wählen …</option>
+              <option value="Altstadtführung Regensburg"       data-i18n-option="form.tour.opt1">Altstadtführung Regensburg</option>
+              <option value="Walhalla & Kloster Weltenburg"    data-i18n-option="form.tour.opt2">Walhalla & Kloster Weltenburg</option>
+              <option value="Tagesausflug München / Nürnberg"  data-i18n-option="form.tour.opt3">Tagesausflug München / Nürnberg</option>
+              <option value="Individuelle Privatführung"       data-i18n-option="form.tour.opt4">Individuelle Privatführung</option>
+              <option value="Sonstiges"                        data-i18n-option="form.tour.opt5">Sonstiges / Noch nicht sicher</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="field-message" data-i18n="form.message.label">Ihre Nachricht</label>
+            <textarea
+              id="field-message"
+              class="form-input"
+              name="message"
+              rows="5"
+              data-i18n-placeholder="form.message.placeholder"
+              placeholder="Wann planen Sie Ihren Besuch? Wie viele Personen? Haben Sie besondere Wünsche?"
+              required
+            ></textarea>
+            <span class="form-error" id="error-message" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary" data-i18n="form.submit">
+            Nachricht senden
+          </button>
+
+        </form>
+
+        <div id="form-success" class="form-success" hidden>
+          <span class="success-icon" aria-hidden="true">✓</span>
+          <div>
+            <p class="success-title">Vielen Dank!</p>
+            <p class="success-text">Ihr E-Mail-Programm sollte sich geöffnet haben. Ich freue mich auf Ihre Nachricht und melde mich bald.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info card -->
+      <div class="contact-info-card reveal">
+        <div>
+          <p style="font-family:'Playfair Display',Georgia,serif; font-size:1.125rem; font-weight:700; color:var(--c-offwhite); margin-bottom:0.2rem;">Daniela Furcas-Lindner</p>
+          <p style="font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(245,240,232,0.4);">Stadtführerin · Regensburg</p>
+        </div>
+
+        <div class="contact-info__row">
+          <span class="contact-info__label" data-i18n="contact.email.label">E-Mail</span>
+          <div class="contact-info__value">
+            <a href="mailto:danielafurcas@hotmail.de">danielafurcas@hotmail.de</a>
+          </div>
+        </div>
+
+        <div class="contact-info__row">
+          <span class="contact-info__label">Organisation</span>
+          <div class="contact-info__value" style="font-size:0.875rem; color:rgba(245,240,232,0.7);">
+            Gästeführer Region Regensburg e.V.
+          </div>
+        </div>
+
+        <div class="contact-info__row">
+          <span class="contact-info__label">Sprachen</span>
+          <div class="contact-info__value" style="font-size:0.875rem; color:rgba(245,240,232,0.7);">
+            Deutsch · English · Italiano
+          </div>
+        </div>
+
+        <div class="contact-info__response" data-i18n="contact.response">
+          Antwort innerhalb von 24 Stunden
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:0.5rem; margin-top:0.25rem;">
+          <span class="badge" style="background:rgba(201,168,76,0.10); color:var(--c-gold); border-color:var(--c-gold-border);" data-i18n="about.badge1">BVGD-zertifiziert</span>
+          <span class="badge" style="background:rgba(201,168,76,0.10); color:var(--c-offwhite-80); border-color:rgba(245,240,232,0.15); font-size:0.65rem;" data-i18n="about.badge2">Gästeführer Region Regensburg e.V.</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="footer" aria-label="Seitenende">
+  <div class="container">
+
+    <div class="footer__top">
+      <div class="footer__brand">
+        <div class="footer__logo">
+          <div class="monogram" aria-hidden="true">DFL</div>
+          <span style="font-family:'Playfair Display',Georgia,serif; font-size:1rem; font-weight:700; color:var(--c-offwhite);">Daniela Furcas-Lindner</span>
+        </div>
+        <p class="footer__tagline" data-i18n="footer.tagline">
+          Zertifizierte Stadtführerin · Regensburg, Bayern
+        </p>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.nav.title">Navigation</h4>
+        <ul>
+          <li><a href="#ueber-mich" data-i18n="nav.about">Über mich</a></li>
+          <li><a href="#touren" data-i18n="nav.tours">Touren</a></li>
+          <li><a href="#highlights" data-i18n="nav.highlights">Highlights</a></li>
+          <li><a href="#warum-daniela" data-i18n="nav.why">Warum ich</a></li>
+          <li><a href="#kontakt" data-i18n="nav.contact">Kontakt</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 data-i18n="footer.contact.title">Kontakt</h4>
+        <ul>
+          <li><a href="mailto:danielafurcas@hotmail.de">danielafurcas@hotmail.de</a></li>
+          <li>
+            <a href="https://die-gaestefuehrer.de/profile/daniela-furcas-linder-1011" target="_blank" rel="noopener noreferrer">
+              BVGD-Profil ↗
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__copy" data-i18n="footer.copyright">
+        © 2024 Daniela Furcas-Lindner. Alle Rechte vorbehalten.
+      </p>
+      <nav class="footer__legal" aria-label="Rechtliche Links">
+        <a href="#" data-i18n="footer.legal.imprint">Impressum</a>
+        <a href="#" data-i18n="footer.legal.privacy">Datenschutz</a>
+      </nav>
+    </div>
+
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
